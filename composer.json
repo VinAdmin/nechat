@@ -22,8 +22,8 @@
     "repositories": [
     ],
     "require": {
-        "vinadmin/wco": "^v1.0",
-        "tracy/tracy": "v2.11.3",
+        "vinadmin/wco": "^v1.0.2",
+        "tracy/tracy": "v2.12.3",
         "robmorgan/phinx": "0.12.11",
         "firebase/php-jwt": "v7.0.5",
         "ramsey/uuid": "5.x-dev"
